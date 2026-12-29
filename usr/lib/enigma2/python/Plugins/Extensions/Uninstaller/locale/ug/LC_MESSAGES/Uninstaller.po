@@ -26,7 +26,7 @@ msgid "Force Remove"
 msgstr ""
 
 msgid "Force Removing ipk %s"
-msgstr "Ipk% s نى چىقىرىۋېتىش"
+msgstr "Ipk%s نى چىقىرىۋېتىش"
 
 msgid "Please Select the Package to Remove"
 msgstr "چىقىرىۋېتىش بولىقىنى تاللاڭ"
@@ -38,10 +38,10 @@ msgid "Remove"
 msgstr "ئۆچۈرۈڭ"
 
 msgid "Removing dpkg %s"
-msgstr "Dpkg% s نى چىقىرىۋېتىش"
+msgstr "Dpkg%s نى چىقىرىۋېتىش"
 
 msgid "Removing ipk %s"
-msgstr "Ipk% s نى ئېلىۋېتىش"
+msgstr "Ipk%s نى ئېلىۋېتىش"
 
 msgid "Select method:"
 msgstr "تاللاش ئۇسۇلى:"

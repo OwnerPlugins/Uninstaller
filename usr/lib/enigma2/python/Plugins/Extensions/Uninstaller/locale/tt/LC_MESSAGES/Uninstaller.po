@@ -26,7 +26,7 @@ msgid "Force Remove"
 msgstr "Көч бетерү"
 
 msgid "Force Removing ipk %s"
-msgstr "Көч ipk% s бетерү"
+msgstr "Көч ipk%s бетерү"
 
 msgid "Please Select the Package to Remove"
 msgstr "Зинһар, бетерү өчен пакетны сайлагыз"
@@ -38,10 +38,10 @@ msgid "Remove"
 msgstr "Чыгар"
 
 msgid "Removing dpkg %s"
-msgstr "Dpkg% s бетерү"
+msgstr "Dpkg%s бетерү"
 
 msgid "Removing ipk %s"
-msgstr "Ipk% s бетерү"
+msgstr "Ipk%s бетерү"
 
 msgid "Select method:"
 msgstr "Методны сайлагыз:"

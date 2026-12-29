@@ -26,7 +26,7 @@ msgid "Force Remove"
 msgstr "Güýç aýyrmak"
 
 msgid "Force Removing ipk %s"
-msgstr "Ipk% s aýyrmak"
+msgstr "Ipk%s aýyrmak"
 
 msgid "Please Select the Package to Remove"
 msgstr "Aýyrmak üçin bukjany saýlaň"
@@ -38,10 +38,10 @@ msgid "Remove"
 msgstr "Aýyr"
 
 msgid "Removing dpkg %s"
-msgstr "Dpkg% s aýyrmak"
+msgstr "Dpkg%s aýyrmak"
 
 msgid "Removing ipk %s"
-msgstr "Ipk% s aýyrmak"
+msgstr "Ipk%s aýyrmak"
 
 msgid "Select method:"
 msgstr "Usuly saýlaň:"
