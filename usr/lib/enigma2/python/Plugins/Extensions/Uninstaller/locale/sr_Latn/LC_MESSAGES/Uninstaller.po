@@ -26,7 +26,7 @@ msgid "Force Remove"
 msgstr "Присилно уклони"
 
 msgid "Force Removing ipk %s"
-msgstr "Присилно уклањање ипк %с"
+msgstr "Присилно уклањање ипк %s"
 
 msgid "Please Select the Package to Remove"
 msgstr "Молимо изаберите пакет за уклањање"
@@ -38,10 +38,10 @@ msgid "Remove"
 msgstr "Уклони"
 
 msgid "Removing dpkg %s"
-msgstr "Уклањање дпкг %с"
+msgstr "Уклањање дпкг %s"
 
 msgid "Removing ipk %s"
-msgstr "Уклањање ипк %с"
+msgstr "Уклањање ипк %s"
 
 msgid "Select method:"
 msgstr "Изаберите метод:"

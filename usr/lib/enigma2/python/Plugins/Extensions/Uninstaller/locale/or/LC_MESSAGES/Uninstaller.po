@@ -26,7 +26,7 @@ msgid "Force Remove"
 msgstr "ଫୋର୍ସ ଅପସାରଣ କରନ୍ତୁ |"
 
 msgid "Force Removing ipk %s"
-msgstr "Ipk% s ଅପସାରଣ କରିବାକୁ ବାଧ୍ୟ |"
+msgstr "Ipk%s ଅପସାରଣ କରିବାକୁ ବାଧ୍ୟ |"
 
 msgid "Please Select the Package to Remove"
 msgstr "ଅପସାରଣ କରିବାକୁ ଦୟାକରି ପ୍ୟାକେଜ୍ ଚୟନ କରନ୍ତୁ |"
@@ -38,10 +38,10 @@ msgid "Remove"
 msgstr "ଅପସାରଣ କରନ୍ତୁ |"
 
 msgid "Removing dpkg %s"
-msgstr "Dpkg% s ଅପସାରଣ କରିବା |"
+msgstr "Dpkg%s ଅପସାରଣ କରିବା |"
 
 msgid "Removing ipk %s"
-msgstr "Ipk% s ଅପସାରଣ କରୁଛି"
+msgstr "Ipk%s ଅପସାରଣ କରୁଛି"
 
 msgid "Select method:"
 msgstr "ପଦ୍ଧତି ଚୟନ କରନ୍ତୁ:"
